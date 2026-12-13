@@ -131376,7 +131376,9 @@ break
 case 34:s=36
 return A.e(n.rT(),$async$hM)
 case 36:case 35:if(!m.$0()){s=1
-break}s=n.w.a===0&&!n.k4?37:38
+break}if(!n.a.e)a2=n.w.a===0&&!n.k4
+else a2=!0
+s=a2?37:38
 break
 case 37:s=39
 return A.e(n.avN(),$async$hM)
@@ -131467,7 +131469,13 @@ b0={}
 s=7
 return A.e(A.cQ(),$async$rT)
 case 7:m=c2
-b1=n.cl()
+s=n.a.e?8:9
+break
+case 8:s=10
+return A.e(J.eK(m,"unsaved_schedule_auto_backup_"+n.cl()+"_"+n.ig()),$async$rT)
+case 10:s=1
+break
+case 9:b1=n.cl()
 b2=n.ig()
 b3=A.by(J.f(m.a,"unsaved_schedule_auto_backup_"+b1+"_"+b2))
 l=b3==null?A.by(J.f(m.a,"unsaved_schedule_auto_backup")):b3
@@ -131477,29 +131485,22 @@ k=b1.a(B.K.bu(0,l))
 j=A.eI(J.f(k,"timestamp"))
 if(j==null){s=1
 break}i=new A.bE(A.lR(j,0,!1),0,!1)
-s=B.c.aY(new A.bE(Date.now(),0,!1).hQ(i).a,36e8)>24?8:9
+s=B.c.aY(new A.bE(Date.now(),0,!1).hQ(i).a,36e8)>24?11:12
 break
-case 8:s=10
+case 11:s=13
 return A.e(J.eK(m,"unsaved_schedule_auto_backup_"+n.cl()+"_"+n.ig()),$async$rT)
-case 10:s=11
+case 13:s=14
 return A.e(J.eK(m,"unsaved_schedule_auto_backup"),$async$rT)
-case 11:s=1
+case 14:s=1
 break
-case 9:h=A.by(J.f(k,"device_id"))
+case 12:h=A.by(J.f(k,"device_id"))
 g=A.by(J.f(m.a,"anon_device_id"))
 if(!J.h(h,g)){s=1
 break}f=A.by(J.f(k,"selectedOrganization"))
 b2=n.V
 e=B.b.p(b2==null?"":b2)
-b2=n.a.e
-if(b2&&f!=null&&B.b.p(f).length!==0&&B.b.p(f)!==e){s=1
-break}s=b2&&!n.p3?12:13
-break
-case 12:s=14
-return A.e(J.eK(m,"unsaved_schedule_auto_backup_"+n.cl()+"_"+n.ig()),$async$rT)
-case 14:s=1
-break
-case 13:s=15
+if(n.a.e&&f!=null&&B.b.p(f).length!==0&&B.b.p(f)!==e){s=1
+break}s=15
 return A.e(n.yR(),$async$rT)
 case 15:if(n.c==null){s=1
 break}d=$.aH()
